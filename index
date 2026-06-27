@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rohith Singireddy | Creative Developer & Editor</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght=300;400;600;800&family=Space+Grotesk:wght=400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #050508;
+            overflow-x: hidden;
+        }
+        .heading-font {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        /* Electronic Neon Glow Effects */
+        .neon-text-cyan {
+            text-shadow: 0 0 10px rgba(6, 182, 212, 0.7), 0 0 20px rgba(6, 182, 212, 0.4);
+        }
+        .neon-text-violet {
+            text-shadow: 0 0 10px rgba(139, 92, 246, 0.7), 0 0 20px rgba(139, 92, 246, 0.4);
+        }
+        .neon-border-cyan {
+            box-shadow: 0 0 15px rgba(6, 182, 212, 0.2), inset 0 0 15px rgba(6, 182, 212, 0.1);
+            border: 1px solid rgba(6, 182, 212, 0.4);
+        }
+        .neon-border-violet:hover {
+            box-shadow: 0 0 20px rgba(139, 92, 246, 0.4);
+            border-color: rgba(139, 92, 246, 0.8);
+            transition: all 0.3s ease;
+        }
+        /* Custom Video Timeline Accent Scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #050508;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #8b5cf6;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #06b6d4;
+        }
+    </style>
+</head>
+<body class="text-gray-100 selection:bg-cyan-500 selection:text-black">
+
+    <header class="fixed top-0 left-0 w-full z-50 bg-[#050508]/80 backdrop-blur-md border-b border-gray-800/50 px-4 md:px-6 py-4 flex justify-between items-center">
+        <div class="heading-font text-lg md:text-xl font-bold tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-violet-500">
+            <i class="fa-solid fa-code mr-2 animate-pulse"></i>ROHITH.S
+        </div>
+        <nav class="hidden lg:flex space-x-6 xl:space-x-8 text-xs font-semibold tracking-wide uppercase">
+            <a href="#about" class="hover:text-cyan-400 transition-colors">About</a>
+            <a href="#capabilities" class="hover:text-fuchsia-400 transition-colors">Workflows</a>
+            <a href="#skills" class="hover:text-cyan-400 transition-colors">Stack</a>
+            <a href="#work" class="hover:text-violet-400 transition-colors">Live Reel</a>
+        </nav>
+        <a href="mailto:rohithsingireddy995@gmail.com" class="neon-border-cyan px-3 md:px-4 py-2 rounded-full text-[10px] md:text-xs font-bold uppercase tracking-widest bg-cyan-950/30 text-cyan-400 hover:bg-cyan-400 hover:text-black transition-all duration-300">
+            Hire Me
+        </a>
+    </header>
+
+    <section class="min-h-screen flex flex-col justify-center items-center text-center relative px-4 pt-24 pb-12">
+        <div class="absolute top-24 left-4 border-l-2 border-t-2 border-cyan-500 w-6 h-6 opacity-40"></div>
+        <div class="absolute top-24 right-4 border-r-2 border-t-2 border-cyan-500 w-6 h-6 opacity-40"></div>
+        <div class="absolute bottom-12 left-4 border-l-2 border-b-2 border-cyan-500 w-6 h-6 opacity-40"></div>
+        <div class="absolute bottom-12 right-4 border-r-2 border-b-2 border-cyan-500 w-6 h-6 opacity-40"></div>
+        
+        <div class="absolute top-28 left-6 text-[9px] text-cyan-400 font-mono tracking-widest uppercase opacity-30 hidden xl:block">
+            SYS STATUS: ONLINE // RENDER ENG: ACTIVE
+        </div>
+
+        <span class="text-[10px] md:text-xs font-bold tracking-widest text-cyan-400 bg-cyan-950/50 border border-cyan-800 px-3 py-1.5 rounded-full uppercase mb-6 neon-text-cyan max-w-full inline-block text-center">
+            Videographer ● Tech-Driven Editor ● CSE Graduate
+        </span>
+        <h1 class="heading-font text-3xl sm:text-5xl md:text-7xl font-extrabold tracking-tight mb-6 bg-gradient-to-b from-white via-gray-200 to-gray-500 bg-clip-text text-transparent leading-tight">
+            Where Code Meets Camera.<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-fuchsia-500 to-violet-500 neon-text-violet">Visuals Optimized.</span>
+        </h1>
+        <p class="max-w-2xl text-gray-400 text-sm md:text-lg mb-8 font-light leading-relaxed px-2">
+            Blending the structured logic of Computer Science with high-impact multimedia production. An award-winning filmmaker specializing in dynamic media pipelines, precision editing, and technical post-production workflows.
+        </p>
+        <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4 w-full sm:w-auto px-6">
+            <a href="#work" class="bg-gradient-to-r from-cyan-500 to-violet-600 text-black font-bold px-8 py-3.5 rounded-md hover:scale-105 transition-transform text-sm tracking-wider uppercase text-center shadow-[0_0_20px_rgba(139,92,246,0.5)]">
+                Launch Showcase
+            </a>
+            <a href="https://linkedin.com/in/singireddyrohith" target="_blank" class="border border-gray-700 hover:border-violet-500 text-gray-300 font-semibold px-6 py-3.5 rounded-md transition-colors text-sm flex items-center justify-center gap-2">
+                <i class="fa-brands fa-linkedin"></i> LinkedIn
+            </a>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 px-4 md:px-6 max-w-7xl mx-auto border-t border-gray-900">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-12 items-center">
+            <div class="lg:col-span-1">
+                <h2 class="heading-font text-2xl md:text-3xl font-bold uppercase tracking-wider mb-4 text-violet-400">
+                    The Hybrid Mind
+                </h2>
+                <p class="text-gray-400 text-sm md:text-base leading-relaxed mb-4">
+                    Holding a background in Computer Science & Engineering, I look at the timeline differently. I treat audio frequencies, pacing, and visual grading layers like complex pipelines—refining and debugging until execution is flawless.
+                </p>
+                <p class="text-gray-400 text-sm md:text-base leading-relaxed">
+                    From raw video asset capturing to high-end motion layouts, my workflow is built around speed, quality assurance, and cutting-edge media technology.
+                </p>
+            </div>
+            
+            <div id="experience" class="lg:col-span-2 grid grid-cols-1 sm:grid-cols-3 gap-4 md:gap-6">
+                <div class="bg-gradient-to-br from-gray-900 to-black p-6 md:p-8 rounded-xl border border-gray-800 neon-border-violet text-center">
+                    <div class="heading-font text-4xl md:text-5xl font-extrabold text-cyan-400 mb-2 neon-text-cyan">
+                        <span class="counter" data-target="200">0</span>+
+                    </div>
+                    <div class="text-[10px] md:text-xs font-bold tracking-widest text-gray-400 uppercase">Videos Compiled</div>
+                </div>
+                <div class="bg-gradient-to-br from-gray-900 to-black p-6 md:p-8 rounded-xl border border-gray-800 neon-border-violet text-center">
+                    <div class="heading-font text-4xl md:text-5xl font-extrabold text-violet-400 mb-2 neon-text-violet">
+                        <span class="counter" data-target="1">0</span>st
+                    </div>
+                    <div class="text-[10px] md:text-xs font-bold tracking-widest text-gray-400 uppercase">IIT KGP short film 2k24 Winner</div>
+                </div>
+                <div class="bg-gradient-to-br from-gray-900 to-black p-6 md:p-8 rounded-xl border border-gray-800 neon-border-violet text-center">
+                    <div class="heading-font text-4xl md:text-5xl font-extrabold text-fuchsia-400 mb-2">
+                        <span class="counter" data-target="100">0</span>%
+                    </div>
+                    <div class="text-[10px] md:text-xs font-bold tracking-widest text-gray-400 uppercase">Algorithmic Pacing</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="capabilities" class="py-20 px-4 md:px-6 max-w-7xl mx-auto border-t border-gray-900">
+        <div class="text-center mb-12">
+            <h2 class="heading-font text-2xl md:text-3xl font-extrabold tracking-wide uppercase text-transparent bg-clip-text bg-gradient-to-r from-white via-gray-300 to-gray-500">
+                Post-Production Core Competencies
+            </h2>
+            <div class="w-20 h-1 bg-gradient-to-r from-fuchsia-500 to-violet-500 mx-auto mt-4 rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
+            <div class="bg-gradient-to-b from-[#0e0e17] to-black p-5 md:p-6 rounded-xl border border-gray-800/80 hover:border-cyan-500/50 transition-all duration-300">
+                <div class="text-cyan-400 text-xl mb-3"><i class="fa-solid fa-closed-captioning"></i></div>
+                <h4 class="heading-font text-base md:text-lg font-bold text-gray-200 mb-2 uppercase tracking-wide">Dynamic Captions</h4>
+                <p class="text-xs text-gray-400 font-light leading-relaxed">
+                    Precision text synchronization, customized text overlays, kinetic word-by-word tracking, and rapid automated caption styling engineered for short-form retention layouts.
+                </p>
+            </div>
+
+            <div class="bg-gradient-to-b from-[#0e0e17] to-black p-5 md:p-6 rounded-xl border border-gray-800/80 hover:border-violet-500/50 transition-all duration-300">
+                <div class="text-violet-400 text-xl mb-3"><i class="fa-solid fa-volume-high"></i></div>
+                <h4 class="heading-font text-base md:text-lg font-bold text-gray-200 mb-2 uppercase tracking-wide">Audio FX & SFX</h4>
+                <p class="text-xs text-gray-400 font-light leading-relaxed">
+                    Multilayer audio tracking, ambient leveling, transition sound effects (whooshes, hits, risers), and custom soundscapes tuned to perfectly drive video pacing.
+                </p>
+            </div>
+
+            <div class="bg-gradient-to-b from-[#0e0e17] to-black p-5 md:p-6 rounded-xl border border-gray-800/80 hover:border-fuchsia-500/50 transition-all duration-300">
+                <div class="text-fuchsia-400 text-xl mb-3"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                <h4 class="heading-font text-base md:text-lg font-bold text-gray-200 mb-2 uppercase tracking-wide">Visual EFX & Graphics</h4>
+                <p class="text-xs text-gray-400 font-light leading-relaxed">
+                    Seamless keyframed layouts, complex overlays, smooth masking shifts, lens artifacts, and custom dynamic animations tailored for continuous viewer engagement.
+                </p>
+            </div>
+
+            <div class="bg-gradient-to-b from-[#0e0e17] to-black p-5 md:p-6 rounded-xl border border-gray-800/80 hover:border-cyan-500/50 transition-all duration-300">
+                <div class="text-cyan-400 text-xl mb-3"><i class="fa-solid fa-chart-line"></i></div>
+                <h4 class="heading-font text-base md:text-lg font-bold text-gray-200 mb-2 uppercase tracking-wide">Marketing Production</h4>
+                <p class="text-xs text-gray-400 font-light leading-relaxed">
+                    High-retention commercial video structures, high-impact hook positioning, digital ad formatting, and strategic call-to-action video pipelines optimized for conversions.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-20 bg-[#09090e] border-y border-gray-900 px-4 md:px-6">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="heading-font text-2xl md:text-3xl font-bold uppercase tracking-widest mb-12 text-center text-cyan-400">
+                The Technical Ecosystem
+            </h2>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="font-mono text-[10px] md:text-xs uppercase tracking-widest text-gray-500 mb-4">// Production & Creative Tools</h3>
+                    <div class="grid grid-cols-2 gap-3 md:gap-4">
+                        <div class="p-3 md:p-4 bg-black/40 border border-gray-800 rounded-lg text-sm"><i class="fa-solid fa-video text-violet-400 mr-2"></i> Premiere Pro</div>
+                        <div class="p-3 md:p-4 bg-black/40 border border-gray-800 rounded-lg text-sm"><i class="fa-solid fa-clapperboard text-cyan-400 mr-2"></i> CapCut PC</div>
+                        <div class="p-3 md:p-4 bg-black/40 border border-gray-800 rounded-lg text-sm"><i class="fa-solid fa-wand-magic-sparkles text-fuchsia-400 mr-2"></i> Alight Motion</div>
+                        <div class="p-3 md:p-4 bg-black/40 border border-gray-800 rounded-lg text-sm"><i class="fa-solid fa-scissors text-violet-400 mr-2"></i> VN Editor</div>
+                        <div class="p-3 md:p-4 bg-black/40 border border-gray-800 rounded-lg text-sm"><i class="fa-solid fa-palette text-cyan-400 mr-2"></i> Canva Suite</div>
+                        <div class="p-3 md:p-4 bg-black/40 border border-gray-800 rounded-lg text-sm"><i class="fa-solid fa-camera text-fuchsia-400 mr-2"></i> Photography</div>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="font-mono text-[10px] md:text-xs uppercase tracking-widest text-gray-500 mb-4">// Software & Architecture Stack</h3>
+                    <div class="grid grid-cols-2 gap-3 md:gap-4">
+                        <div class="p-3 md:p-4 bg-black/40 border border-gray-800 rounded-lg text-sm"><i class="fa-brands fa-python text-cyan-400 mr-2"></i> Python Engine</div>
+                        <div class="p-3 md:p-4 bg-black/40 border border-gray-800 rounded-lg text-sm"><i class="fa-brands fa-java text-violet-400 mr-2"></i> Java / C Logic</div>
+                        <div class="p-3 md:p-4 bg-black/40 border border-gray-800 rounded-lg text-sm"><i class="fa-solid fa-database text-fuchsia-400 mr-2"></i> MySQL Datasets</div>
+                        <div class="p-3 md:p-4 bg-black/40 border border-gray-800 rounded-lg text-sm"><i class="fa-solid fa-bug text-cyan-400 mr-2"></i> Code Debugging</div>
+                        <div class="p-3 md:p-4 bg-black/40 border border-gray-800 rounded-lg text-sm"><i class="fa-solid fa-terminal text-violet-400 mr-2"></i> System Analysis</div>
+                        <div class="p-3 md:p-4 bg-black/40 border border-gray-800 rounded-lg text-sm"><i class="fa-solid fa-layer-group text-fuchsia-400 mr-2"></i> Web UI (HTML/CSS)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="work" class="py-20 px-4 md:px-6 max-w-7xl mx-auto">
+        <div class="text-center mb-12">
+            <h2 class="heading-font text-2xl md:text-4xl font-extrabold tracking-wide uppercase text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-400">
+                Live Video Showcase
+            </h2>
+            <div class="w-20 h-1 bg-gradient-to-r from-cyan-400 to-violet-500 mx-auto mt-4 rounded-full"></div>
+            <p class="text-gray-500 text-[10px] md:text-sm mt-4 tracking-widest uppercase">
+                Direct raw link playback — Multi-device Aspect Responsive
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 items-start">
+            <div class="bg-gradient-to-b from-gray-900 to-black rounded-xl overflow-hidden neon-border-cyan flex flex-col h-full">
+                <div class="relative bg-black/60 flex items-center justify-center border-b border-gray-900/50 h-[50vh] sm:h-[360px] md:h-[480px]">
+                    <video class="w-full h-full object-contain aspect-auto" controls preload="metadata">
+                        <source src="https://docs.google.com/uc?export=download&id=106JjDPZQw4lfC50SBxBGFI29K5ZWrPEI" type="video/mp4">
+                    </video>
+                </div>
+                <div class="p-4 bg-black/40 mt-auto">
+                    <span class="text-xs font-mono text-cyan-400 tracking-wider">DEMO #01</span>
+                </div>
+            </div>
+
+            <div class="bg-gradient-to-b from-gray-900 to-black rounded-xl overflow-hidden neon-border-cyan flex flex-col h-full">
+                <div class="relative bg-black/60 flex items-center justify-center border-b border-gray-900/50 h-[50vh] sm:h-[360px] md:h-[480px]">
+                    <video class="w-full h-full object-contain aspect-auto" controls preload="metadata">
+                        <source src="https://docs.google.com/uc?export=download&id=1oLWdEjBJBYTvtqcz0TUEMpx_qtEYzf_y" type="video/mp4">
+                    </video>
+                </div>
+                <div class="p-4 bg-black/40 mt-auto">
+                    <span class="text-xs font-mono text-violet-400 tracking-wider">DEMO #02</span>
+                </div>
+            </div>
+
+            <div class="bg-gradient-to-b from-gray-900 to-black rounded-xl overflow-hidden neon-border-cyan flex flex-col h-full">
+                <div class="relative bg-black/60 flex items-center justify-center border-b border-gray-900/50 h-[50vh] sm:h-[360px] md:h-[480px]">
+                    <video class="w-full h-full object-contain aspect-auto" controls preload="metadata">
+                        <source src="https://docs.google.com/uc?export=download&id=1d-L6hbTFDs5v_Lr5FsWIYx1zFM0XoZf-" type="video/mp4">
+                    </video>
+                </div>
+                <div class="p-4 bg-black/40 mt-auto">
+                    <span class="text-xs font-mono text-cyan-400 tracking-wider">DEMO #03</span>
+                </div>
+            </div>
+
+            <div class="bg-gradient-to-b from-gray-900 to-black rounded-xl overflow-hidden neon-border-cyan flex flex-col h-full">
+                <div class="relative bg-black/60 flex items-center justify-center border-b border-gray-900/50 h-[50vh] sm:h-[360px] md:h-[480px]">
+                    <video class="w-full h-full object-contain aspect-auto" controls preload="metadata">
+                        <source src="https://docs.google.com/uc?export=download&id=106JjDPZQw4lfC50SBxBGFI29K5ZWrPEI" type="video/mp4">
+                    </video>
+                </div>
+                <div class="p-4 bg-black/40 mt-auto">
+                    <span class="text-xs font-mono text-violet-400 tracking-wider">DEMO #04</span>
+                </div>
+            </div>
+
+            <div class="bg-gradient-to-b from-gray-900 to-black rounded-xl overflow-hidden neon-border-cyan flex flex-col h-full">
+                <div class="relative bg-black/60 flex items-center justify-center border-b border-gray-900/50 h-[50vh] sm:h-[360px] md:h-[480px]">
+                    <video class="w-full h-full object-contain aspect-auto" controls preload="metadata">
+                        <source src="https://docs.google.com/uc?export=download&id=1aOoPZSJWTPHaykTx_FUaSU9BfFlh9sGf" type="video/mp4">
+                    </video>
+                </div>
+                <div class="p-4 bg-black/40 mt-auto">
+                    <span class="text-xs font-mono text-cyan-400 tracking-wider">DEMO #05</span>
+                </div>
+            </div>
+
+            <div class="bg-gradient-to-b from-gray-900 to-black rounded-xl overflow-hidden neon-border-cyan flex flex-col h-full">
+                <div class="relative bg-black/60 flex items-center justify-center border-b border-gray-900/50 h-[50vh] sm:h-[360px] md:h-[480px]">
+                    <video class="w-full h-full object-contain aspect-auto" controls preload="metadata">
+                        <source src="https://docs.google.com/uc?export=download&id=19-Z39z8nBdZLVd_NTNFZJMX7xFkFhVTr" type="video/mp4">
+                    </video>
+                </div>
+                <div class="p-4 bg-black/40 mt-auto">
+                    <span class="text-xs font-mono text-violet-400 tracking-wider">DEMO #06</span>
+                </div>
+            </div>
+
+            <div class="bg-gradient-to-b from-gray-900 to-black rounded-xl overflow-hidden neon-border-cyan flex flex-col h-full">
+                <div class="relative bg-black/60 flex items-center justify-center border-b border-gray-900/50 h-[50vh] sm:h-[360px] md:h-[480px]">
+                    <video class="w-full h-full object-contain aspect-auto" controls preload="metadata">
+                        <source src="https://docs.google.com/uc?export=download&id=1F11uVFIvdsXN96-62UUvsGC-9pc8_DAW" type="video/mp4">
+                    </video>
+                </div>
+                <div class="p-4 bg-black/40 mt-auto">
+                    <span class="text-xs font-mono text-cyan-400 tracking-wider">DEMO #07</span>
+                </div>
+            </div>
+
+            <div class="bg-gradient-to-b from-gray-900 to-black rounded-xl overflow-hidden neon-border-cyan flex flex-col h-full">
+                <div class="relative bg-black/60 flex items-center justify-center border-b border-gray-900/50 h-[50vh] sm:h-[360px] md:h-[480px]">
+                    <video class="w-full h-full object-contain aspect-auto" controls preload="metadata">
+                        <source src="https://docs.google.com/uc?export=download&id=1MkK5F02FTPtq4p5fOAlJTXMokuOPmLC_" type="video/mp4">
+                    </video>
+                </div>
+                <div class="p-4 bg-black/40 mt-auto">
+                    <span class="text-xs font-mono text-violet-400 tracking-wider">DEMO #08</span>
+                </div>
+            </div>
+
+            <div class="bg-gradient-to-b from-gray-900 to-black rounded-xl overflow-hidden neon-border-cyan flex flex-col h-full">
+                <div class="relative bg-black/60 flex items-center justify-center border-b border-gray-900/50 h-[50vh] sm:h-[360px] md:h-[480px]">
+                    <video class="w-full h-full object-contain aspect-auto" controls preload="metadata">
+                        <source src="https://docs.google.com/uc?export=download&id=1Z2hxtNPlj3ua7Bfpr7__b8bbQrF5sRnD" type="video/mp4">
+                    </video>
+                </div>
+                <div class="p-4 bg-black/40 mt-auto">
+                    <span class="text-xs font-mono text-cyan-400 tracking-wider">DEMO #09</span>
+                </div>
+            </div>
+
+            <div class="bg-gradient-to-b from-gray-900 to-black rounded-xl overflow-hidden neon-border-cyan flex flex-col h-full">
+                <div class="relative bg-black/60 flex items-center justify-center border-b border-gray-900/50 h-[50vh] sm:h-[360px] md:h-[480px]">
+                    <video class="w-full h-full object-contain aspect-auto" controls preload="metadata">
+                        <source src="https://docs.google.com/uc?export=download&id=1yDrnkLvhHacX_9nbNuW3nT_rdBtwtR8g" type="video/mp4">
+                    </video>
+                </div>
+                <div class="p-4 bg-black/40 mt-auto">
+                    <span class="text-xs font-mono text-violet-400 tracking-wider">DEMO #10</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="border-t border-gray-900 bg-black/80 py-12 px-4 md:px-6 text-center font-mono">
+        <div class="max-w-md mx-auto mb-6 grid grid-cols-1 gap-2 text-xs md:text-sm text-gray-400 break-words">
+            <div><i class="fa-solid fa-user text-cyan-400 mr-2"></i> Rohith Singireddy</div>
+            <div><i class="fa-solid fa-envelope text-violet-400 mr-2"></i> rohithsingireddy995@gmail.com</div>
+            <div><i class="fa-solid fa-phone text-fuchsia-400 mr-2"></i> +91 9951818299</div>
+        </div>
+        <p class="text-[10px] md:text-xs text-gray-600 tracking-wider uppercase mb-3">© 2026 ROHITH SINGIREDDY. INTEGRATED SYSTEM DESIGNS.</p>
+        <p class="text-[9px] md:text-[10px] text-gray-500 uppercase tracking-widest leading-loose">Built seamlessly using: <span class="text-cyan-400">HTML5</span> • <span class="text-violet-400">CSS3 (Tailwind)</span> • <span class="text-fuchsia-400">JavaScript</span></p>
+    </footer>
+
+    <script>
+        const initCounters = () => {
+            const counters = document.querySelectorAll('.counter');
+            const speed = 60;
+
+            counters.forEach(counter => {
+                const updateCount = () => {
+                    const target = +counter.getAttribute('data-target');
+                    const count = +counter.innerText;
+                    const inc = Math.ceil(target / speed);
+
+                    if (count < target) {
+                        counter.innerText = count + inc > target ? target : count + inc;
+                        setTimeout(updateCount, 25);
+                    } else {
+                        counter.innerText = target;
+                    }
+                };
+                updateCount();
+            });
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    initCounters();
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+
+        observer.observe(document.getElementById('experience'));
+    </script>
+</body>
+</html>
